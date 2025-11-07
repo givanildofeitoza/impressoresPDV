@@ -1,0 +1,16 @@
+C:\givanildo\Projetos\impressoesDocumentos\bin\Debug\net8.0-windows\impressoesDocumentos.exe
+C:\givanildo\Projetos\impressoesDocumentos\bin\Debug\net8.0-windows\impressoesDocumentos.deps.json
+C:\givanildo\Projetos\impressoesDocumentos\bin\Debug\net8.0-windows\impressoesDocumentos.runtimeconfig.json
+C:\givanildo\Projetos\impressoesDocumentos\bin\Debug\net8.0-windows\impressoesDocumentos.dll
+C:\givanildo\Projetos\impressoesDocumentos\bin\Debug\net8.0-windows\impressoesDocumentos.pdb
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.Form1.resources
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.csproj.GenerateResource.cache
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.GeneratedMSBuildEditorConfig.editorconfig
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.AssemblyInfoInputs.cache
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.AssemblyInfo.cs
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.csproj.CoreCompileInputs.cache
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.dll
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\refint\impressoesDocumentos.dll
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.pdb
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\impressoesDocumentos.genruntimeconfig.cache
+C:\givanildo\Projetos\impressoesDocumentos\obj\Debug\net8.0-windows\ref\impressoesDocumentos.dll
